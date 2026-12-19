@@ -1,0 +1,2 @@
+ccp_alpha,class_weight,criterion,max_depth,min_samples_leaf,params_json
+0.0,balanced,gini,8,20,"{""ccp_alpha"": 0.0, ""class_weight"": ""balanced"", ""criterion"": ""gini"", ""max_depth"": 8, ""min_samples_leaf"": 20}"
