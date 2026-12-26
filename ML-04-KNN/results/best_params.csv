@@ -1,0 +1,2 @@
+knn__n_neighbors,knn__p,knn__weights,pca,scaler,params_json
+1,1,uniform,passthrough,StandardScaler,"{""knn__n_neighbors"": 1, ""knn__p"": 1, ""knn__weights"": ""uniform"", ""pca"": ""passthrough"", ""scaler"": ""StandardScaler""}"
